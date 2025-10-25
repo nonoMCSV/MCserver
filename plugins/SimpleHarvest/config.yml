@@ -1,0 +1,55 @@
+# SimpleHarvest Configuration
+
+# Enable the plugin
+enable_plugin: true
+
+# Prevent farmland from being converted to dirt when players walk or jump on it
+prevent_farmland_destruction: true
+
+# Enable XP drops
+xp_drop_enabled: true
+
+# Base XP amount (will be multiplied by tool multipliers)
+base_xp_amount: 1
+
+# Enable tool durability loss
+durability_loss: true
+
+# Configure allowed replantable crops (these will be replanted after harvest)
+crop_settings:
+  enabled:
+  - WHEAT
+  - CARROTS
+  - POTATOES
+  - BEETROOTS
+  - NETHER_WART
+
+# XP multipliers for tools
+multipliers:
+  hand: 1
+  wooden_hoe: 1
+  stone_hoe: 2
+  iron_hoe: 3
+  diamond_hoe: 4
+  golden_hoe: 6
+  netherite_hoe: 5
+
+# Drop probabilities for tools (for XP drop chance)
+probabilities:
+  hand: 0.25
+  wooden_hoe: 0.3
+  stone_hoe: 0.4
+  iron_hoe: 0.5
+  diamond_hoe: 0.5
+  golden_hoe: 0.7
+  netherite_hoe: 0.45
+
+# Drop multipliers for crops (affects the number of harvested crop items)
+drop_multipliers:
+  hand: 2
+  wooden_hoe: 2
+  stone_hoe: 3
+  iron_hoe: 4
+  diamond_hoe: 5
+  golden_hoe: 8
+  netherite_hoe: 6

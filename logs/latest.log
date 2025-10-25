@@ -1,0 +1,1411 @@
+[13:16:04] [ServerMain/INFO]: [bootstrap] Running Java 21 (Java HotSpot(TM) 64-Bit Server VM 21.0.7+8-LTS-245; Oracle Corporation null) on Windows 11 10.0 (amd64)
+[13:16:04] [ServerMain/INFO]: [bootstrap] Loading Paper 1.21.10-81-main@7845cba (2025-10-18T00:13:01Z) for Minecraft 1.21.10
+[13:16:06] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[13:16:07] [ServerMain/INFO]: [PluginInitializerManager] Initialized 4 plugins
+[13:16:07] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (4):
+ - Geyser-Spigot (2.9.0-SNAPSHOT), SimpleHarvest (1.0.1), ViaVersion (5.5.1), floodgate (2.2.5-SNAPSHOT (b121-55a85ec))
+[13:16:11] [ServerMain/INFO]: Environment: Environment[sessionHost=https://sessionserver.mojang.com, servicesHost=https://api.minecraftservices.com, profilesHost=https://api.mojang.com, name=PROD]
+[13:16:11] [ServerMain/ERROR]: Couldn't load file/Katters Structures.zip pack metadata: Pack declares support for version newer than 81, but is missing mandatory fields min_format and max_format
+[13:16:15] [ServerMain/INFO]: Loaded 1468 recipes
+[13:16:16] [ServerMain/INFO]: Loaded 2166 advancements
+[13:16:16] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[13:16:16] [ServerMain/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 320.0ms
+[13:16:16] [Server thread/INFO]: Starting minecraft server version 1.21.10
+[13:16:16] [Server thread/INFO]: Loading properties
+[13:16:17] [Server thread/INFO]: This server is running Paper version 1.21.10-81-main@7845cba (2025-10-18T00:13:01Z) (Implementing API version 1.21.10-R0.1-SNAPSHOT)
+[13:16:17] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[13:16:17] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[13:16:17] [Server thread/INFO]: Using 4 threads for Netty based IO
+[13:16:17] [Server thread/INFO]: [MoonriseCommon] Paper is using 4 worker threads, 1 I/O threads
+[13:16:17] [Server thread/INFO]: Default game type: SURVIVAL
+[13:16:17] [Server thread/INFO]: Generating keypair
+[13:16:17] [Server thread/INFO]: Starting Minecraft server on *:25565
+[13:16:18] [Server thread/INFO]: Using default channel type
+[13:16:18] [Server thread/INFO]: Paper: Using Java compression from Velocity.
+[13:16:18] [Server thread/INFO]: Paper: Using Java cipher from Velocity.
+[13:16:18] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b121-55a85ec)
+[13:16:19] [Server thread/INFO]: [floodgate] Took 1,033ms to boot Floodgate
+[13:16:19] [Server thread/INFO]: [ViaVersion] Loading server plugin ViaVersion v5.5.1
+[13:16:19] [Server thread/INFO]: [ViaVersion] ViaVersion 5.5.1 is now loaded. Registering protocol transformers and injecting...
+[13:16:20] [Via-Mappingloader-0/INFO]: [ViaVersion] Loading block connection mappings ...
+[13:16:20] [Via-Mappingloader-0/INFO]: [ViaVersion] Using FastUtil Long2ObjectOpenHashMap for block connections
+[13:16:20] [Server thread/INFO]: [SimpleHarvest] Loading server plugin SimpleHarvest v1.0.1
+[13:16:20] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.9.0-SNAPSHOT
+[13:16:21] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[13:16:21] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[13:16:21] [Server thread/INFO]: Server permissions file permissions.yml is empty, ignoring it
+[13:16:21] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[13:16:21] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[13:16:21] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[13:16:21] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[13:16:21] [Server thread/INFO]: Preparing level "world"
+[13:16:22] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:overworld'...
+[13:16:22] [Server thread/INFO]: Preparing spawn area: 100%
+[13:16:22] [Server thread/INFO]: Prepared spawn area in 2 ms
+[13:16:22] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_nether'...
+[13:16:22] [Server thread/INFO]: Prepared spawn area in 1 ms
+[13:16:22] [Server thread/INFO]: Loading 0 persistent chunks for world 'minecraft:the_end'...
+[13:16:22] [Server thread/INFO]: Prepared spawn area in 1 ms
+[13:16:22] [Server thread/INFO]: Loading 0 persistent chunks for world 'kattersstructures:deep_blue'...
+[13:16:22] [Server thread/INFO]: Prepared spawn area in 1 ms
+[13:16:22] [Server thread/INFO]: Done preparing level "world" (1.052s)
+[13:16:22] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b121-55a85ec)
+[13:16:22] [Server thread/INFO]: [ViaVersion] Enabling ViaVersion v5.5.1
+[13:16:22] [Server thread/INFO]: [ViaVersion] ViaVersion detected server version: 1.21.9-1.21.10 (773)
+[13:16:22] [Server thread/WARN]: [ViaVersion] ViaVersion does not have any compatible versions for this server version!
+[13:16:22] [Server thread/WARN]: [ViaVersion] ViaVersion only supports newer client versions. Use ViaBackwards to allow older versions (ViaRewind for 1.7/1.8) to join.
+[13:16:22] [Server thread/WARN]: [ViaVersion] Get setup help at https://viaversion.com/setup or download ViaBackwards/ViaRewind directly at https://ci.viaversion.com/
+[13:16:22] [Server thread/WARN]: [ViaVersion] Need more help? Join our Discord at https://viaversion.com/discord
+[13:16:22] [Server thread/INFO]: [SimpleHarvest] Enabling SimpleHarvest v1.0.1
+[13:16:22] [Server thread/INFO]: [SimpleHarvest] SimpleHarvest enabled!
+[13:16:22] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.9.0-SNAPSHOT
+[13:16:23] [Server thread/INFO]: [spark] Starting background profiler...
+[13:16:23] [Server thread/INFO]: [spark] The async-profiler engine is not supported for your os/arch (windows11/amd64), so the built-in Java engine will be used instead.
+[13:16:24] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[13:16:24] [Server thread/INFO]: [Geyser-Spigot] 
+[13:16:24] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.9.0-b953 (git-master-e9f2a5c)
+[13:16:24] [Server thread/INFO]: [Geyser-Spigot] 
+[13:16:24] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[13:16:26] [GeyserServer-3-1/INFO]: [Geyser-Spigot] Started Geyser on UDP port 19132
+[13:16:26] [Server thread/INFO]: [Geyser-Spigot] Done (2.341s)! Run /geyser help for help!
+[13:16:26] [Server thread/INFO]: Running delayed init tasks
+[13:16:26] [Craft Scheduler Thread - 1 - ViaVersion/INFO]: [ViaVersion] Finished mapping loading, shutting down loader executor.
+[13:16:26] [Server thread/INFO]: Done (22.911s)! For help, type "help"
+[13:16:27] [Server thread/INFO]: [Not Secure] [Server] Veinminer Loaded!
+[13:16:27] [pool-15-thread-1/WARN]: [floodgate] 
+**********************************
+* You specified an empty prefix in your Floodgate config for Bedrock players!
+* Should a Java player join and a Bedrock player join with the same username, unwanted results and conflicts will happen!
+* We strongly recommend using . as the prefix, but other alternatives that will not conflict include: +, - and *
+**********************************
+[13:19:47] [User Authenticator #0/INFO]: UUID of player best3178 is 220b4d8e-a28d-34ed-b0ae-5256bdba1647
+[13:19:49] [Server thread/INFO]: best3178 joined the game
+[13:19:49] [Server thread/INFO]: best3178[/26.17.13.144:51300] logged in with entity id 920 at ([world]-292.5, 63.0, -966.5)
+[13:26:05] [Async Chat Thread - #1/INFO]: [Not Secure] <best3178> -1900 708
+[13:30:23] [Server thread/INFO]: Villager Villager['Villager'/7469, uuid='47362336-649d-4943-b523-e8facbc81e30', l='ServerLevel[world]', x=-1084.43, y=61.04, z=351.30, cpos=[-68, 21], tl=849, v=true] died, message: 'Villager drowned while trying to escape Drowned'
+[13:38:46] [Server thread/INFO]: best3178 has made the advancement [A Throwaway Joke]
+[14:03:06] [Server thread/INFO]: best3178 was shot by Skeleton
+[14:03:06] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/30858, uuid='aa510823-4433-4ad5-8a9f-8ae56ce686fc', l='ServerLevel[world]', x=-1799.03, y=244.64, z=807.57, cpos=[-113, 50], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[15:32:57] [Server thread/INFO]: best3178 was slain by Piglin Brute
+[15:32:57] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/79281, uuid='6a9b6142-a52a-4a5a-915a-3e226cfddb2f', l='ServerLevel[world_nether]', x=-1020.29, y=72.62, z=-548.46, cpos=[-64, -35], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[15:41:20] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:479) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItem(ServerGamePacketListenerImpl.java:2129) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemPacket.handle(ServerboundUseItemPacket.java:48) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemPacket.handle(ServerboundUseItemPacket.java:9) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:20] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:479) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItem(ServerGamePacketListenerImpl.java:2129) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemPacket.handle(ServerboundUseItemPacket.java:48) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemPacket.handle(ServerboundUseItemPacket.java:9) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:22] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:22] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:22] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:23] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:23] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:24] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:24] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:27] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:36] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:36] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:38] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:38] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:38] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:38] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:39] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:42] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:43] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:45] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:53] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:54] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:55] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:55] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:56] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:58] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:59] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:59] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:41:59] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:01] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:03] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:04] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:04] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:04] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:07] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:09] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:10] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:11] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:12] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:13] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:15] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:15] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:17] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:42:17] [Server thread/ERROR]: Could not pass event PlayerInteractEvent to SimpleHarvest v1.0.1
+java.lang.IllegalArgumentException: amount must be greater than 0
+	at com.google.common.base.Preconditions.checkArgument(Preconditions.java:143) ~[guava-33.3.1-jre.jar:?]
+	at org.bukkit.inventory.ItemStack.of(ItemStack.java:64) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:159) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:138) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.inventory.ItemStack.<init>(ItemStack.java:125) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.harvestReplantable(HarvestListener.java:80) ~[simpleharvest-1.0.1.jar:?]
+	at simpleharvest-1.0.1.jar/de.zevkev.simpleharvest.HarvestListener.onPlayerInteract(HarvestListener.java:63) ~[simpleharvest-1.0.1.jar:?]
+	at co.aikar.timings.TimedEventExecutor.execute(TimedEventExecutor.java:80) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.plugin.RegisteredListener.callEvent(RegisteredListener.java:71) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at io.papermc.paper.plugin.manager.PaperEventManager.callEvent(PaperEventManager.java:54) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at io.papermc.paper.plugin.manager.PaperPluginManagerImpl.callEvent(PaperPluginManagerImpl.java:131) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at org.bukkit.plugin.SimplePluginManager.callEvent(SimplePluginManager.java:628) ~[paper-api-1.21.10-R0.1-SNAPSHOT.jar:?]
+	at org.bukkit.craftbukkit.event.CraftEventFactory.callPlayerInteractEvent(CraftEventFactory.java:518) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.level.ServerPlayerGameMode.useItemOn(ServerPlayerGameMode.java:502) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.network.ServerGamePacketListenerImpl.handleUseItemOn(ServerGamePacketListenerImpl.java:2055) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:45) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.protocol.game.ServerboundUseItemOnPacket.handle(ServerboundUseItemOnPacket.java:10) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor$ListenerAndPacket.handle(PacketProcessor.java:99) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.network.PacketProcessor.executeSinglePacket(PacketProcessor.java:33) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.pollTask(MinecraftServer.java:1516) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.recordTaskExecutionTimeWhileWaiting(MinecraftServer.java:1226) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.runServer(MinecraftServer.java:1357) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at net.minecraft.server.MinecraftServer.lambda$spin$2(MinecraftServer.java:383) ~[paper-1.21.10.jar:1.21.10-81-7845cba]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[?:?]
+[15:44:57] [User Authenticator #1/INFO]: UUID of player BIG_BOSSS is 55e8e93d-d912-315b-be76-825c0615fb26
+[15:44:58] [Server thread/INFO]: BIG_BOSSS joined the game
+[15:44:58] [Server thread/INFO]: BIG_BOSSS[/26.61.163.218:49503] logged in with entity id 84333 at ([world]-244.54167259886043, 63.0, -978.1145976114697)
+[15:50:50] [Server thread/INFO]: best3178 lost connection: Disconnected
+[15:50:50] [Server thread/INFO]: best3178 left the game
+[16:01:01] [Server thread/INFO]: BIG_BOSSS burned to death
+[16:01:01] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['BIG_BOSSS's Head'/88049, uuid='15beef24-b652-4c21-a24c-aea49f919eb8', l='ServerLevel[world_nether]', x=-181.77, y=34.62, z=-91.30, cpos=[-12, -6], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[16:06:15] [Server thread/INFO]: BIG_BOSSS tried to swim in lava to escape Ghast
+[16:06:15] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['BIG_BOSSS's Head'/91475, uuid='3f401c4c-0d61-42c1-a1f2-c5420c720601', l='ServerLevel[world_nether]', x=-203.89, y=31.62, z=29.65, cpos=[-13, 1], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[16:07:53] [Server thread/INFO]: BIG_BOSSS fell from a high place
+[16:07:53] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['BIG_BOSSS's Head'/93948, uuid='c5b340a8-8230-46dc-abc3-51d32eb66a6c', l='ServerLevel[world_nether]', x=-182.29, y=33.62, z=-95.78, cpos=[-12, -6], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;1441327421,-653119141,-1099529636,102103846],name:"BIG_BOSSS",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[16:07:57] [Server thread/INFO]: BIG_BOSSS lost connection: Disconnected
+[16:07:57] [Server thread/INFO]: BIG_BOSSS left the game
+[17:20:32] [User Authenticator #2/INFO]: UUID of player teerazon is 898bc20a-e38c-3b73-8ff4-c5d4755645c1
+[17:20:33] [Server thread/INFO]: teerazon joined the game
+[17:20:33] [Server thread/INFO]: teerazon[/26.63.253.117:55480] logged in with entity id 96329 at ([world]-310.30742439131296, 63.5625, -971.6344385039658)
+[17:20:47] [User Authenticator #2/INFO]: UUID of player best3178 is 220b4d8e-a28d-34ed-b0ae-5256bdba1647
+[17:20:47] [Server thread/INFO]: best3178 joined the game
+[17:20:47] [Server thread/INFO]: best3178[/26.17.13.144:54512] logged in with entity id 96853 at ([world]-271.1290245548493, 64.0, -976.650704617813)
+[17:22:08] [User Authenticator #3/INFO]: UUID of player NainobDebeste is d2298315-c289-3bbb-91c3-0d30aff06ef6
+[17:22:08] [Server thread/INFO]: NainobDebeste joined the game
+[17:22:08] [Server thread/INFO]: NainobDebeste[/26.73.168.207:49912] logged in with entity id 97392 at ([world]-278.4253337923304, 68.0, -965.4362931307211)
+[17:28:52] [Server thread/INFO]: teerazon has made the advancement [Voluntary Exile]
+[17:29:26] [Server thread/INFO]: NainobDebeste has made the advancement [Voluntary Exile]
+[17:30:10] [Server thread/INFO]: best3178 has made the advancement [Voluntary Exile]
+[17:36:29] [Server thread/INFO]: best3178 was slain by Vindicator
+[17:36:29] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/116427, uuid='9dd148ca-8d45-4be4-89e1-2409437abee8', l='ServerLevel[world]', x=-310.35, y=65.92, z=-974.83, cpos=[-20, -61], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[17:36:58] [Server thread/INFO]: best3178 has completed the challenge [Hero of the Village]
+[17:36:58] [Server thread/INFO]: teerazon has completed the challenge [Hero of the Village]
+[17:36:58] [Server thread/INFO]: NainobDebeste has completed the challenge [Hero of the Village]
+[17:43:40] [Server thread/INFO]: teerazon has made the advancement [Eye Spy]
+[17:48:44] [Server thread/INFO]: best3178 has made the advancement [The End?]
+[17:48:44] [Server thread/INFO]: teerazon has made the advancement [The End?]
+[17:48:47] [Server thread/INFO]: Scanning for legacy world dragon fight...
+[17:48:47] [Server thread/INFO]: Found that the dragon has not yet been killed in this world.
+[17:48:49] [Server thread/INFO]: NainobDebeste has made the advancement [The End?]
+[17:48:58] [Server thread/INFO]: teerazon issued server command: /gamerule keepInventory true
+[17:48:58] [Server thread/INFO]: [teerazon: Gamerule keepInventory is now set to: true]
+[17:50:55] [Server thread/INFO]: teerazon has made the advancement [Who Needs Rockets?]
+[17:54:16] [Server thread/INFO]: teerazon has made the advancement [A Throwaway Joke]
+[17:56:18] [Server thread/INFO]: best3178 has made the advancement [Free the End]
+[17:56:18] [Server thread/INFO]: teerazon has made the advancement [Free the End]
+[17:56:18] [Server thread/INFO]: NainobDebeste has made the advancement [Free the End]
+[17:56:18] [Server thread/INFO]: Named entity EnderDragon['Ender Dragon'/129694, uuid='835c1be4-9b0e-47fb-bc68-be51655b060f', l='ServerLevel[world_the_end]', x=0.50, y=82.00, z=0.50, cpos=[0, 0], tl=9011, v=true] died: Ender Dragon was slain by best3178
+[17:56:54] [Server thread/INFO]: teerazon has reached the goal [The Next Generation]
+[17:58:09] [Server thread/INFO]: teerazon has made the advancement [Remote Getaway]
+[17:58:47] [Server thread/INFO]: NainobDebeste has made the advancement [Remote Getaway]
+[18:01:21] [Server thread/INFO]: NainobDebeste has made the advancement [Desolation]
+[18:02:36] [Server thread/INFO]: teerazon has made the advancement [Desolation]
+[18:05:40] [Async Chat Thread - #3/INFO]: [Not Secure] <NainobDebeste> 2117 451
+[18:05:52] [Server thread/INFO]: NainobDebeste has made the advancement [The City at the End of the Game]
+[18:08:06] [Server thread/INFO]: teerazon has made the advancement [The City at the End of the Game]
+[18:10:32] [Server thread/INFO]: teerazon has made the advancement [Local Brewery]
+[18:10:48] [Server thread/INFO]: teerazon has reached the goal [Sky's the Limit]
+[18:15:26] [Server thread/INFO]: NainobDebeste has reached the goal [Sky's the Limit]
+[18:17:22] [Server thread/INFO]: teerazon fell out of the world
+[18:17:22] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['teerazon's Head'/178943, uuid='3e4fbd18-4a86-488c-9b47-baa50f7be686', l='ServerLevel[world_the_end]', x=895.77, y=-121.93, z=-864.08, cpos=[55, -55], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:22:08] [Server thread/INFO]: best3178 has made the advancement [Remote Getaway]
+[18:22:28] [Server thread/INFO]: teerazon lost connection: Disconnected
+[18:22:28] [Server thread/INFO]: teerazon left the game
+[18:23:03] [User Authenticator #4/INFO]: UUID of player teerazon is 898bc20a-e38c-3b73-8ff4-c5d4755645c1
+[18:23:03] [Server thread/INFO]: teerazon joined the game
+[18:23:03] [Server thread/INFO]: teerazon[/26.63.253.117:53344] logged in with entity id 189965 at ([world]-318.05316649332406, 63.0, -970.6479565588138)
+[18:23:36] [Server thread/INFO]: NainobDebeste fell from a high place
+[18:23:36] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['NainobDebeste's Head'/190928, uuid='e9220082-e2fa-4ce1-85e0-5c689b5dd96e', l='ServerLevel[world_the_end]', x=2137.80, y=72.62, z=500.33, cpos=[133, 31], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:23:36] [Server thread/INFO]: best3178 was slain by Enderman
+[18:23:36] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/190934, uuid='39aaac3a-1386-475d-9f03-dcf230229543', l='ServerLevel[world_the_end]', x=1345.06, y=45.62, z=79.70, cpos=[84, 4], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:25:16] [Server thread/INFO]: teerazon fell from a high place
+[18:25:16] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['teerazon's Head'/192938, uuid='1c6392b4-6bb5-409f-9c1a-fe2d608bdf27', l='ServerLevel[world]', x=-278.81, y=65.62, z=-955.60, cpos=[-18, -60], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:26:58] [Server thread/INFO]: best3178 has reached the goal [Sky's the Limit]
+[18:30:22] [Server thread/INFO]: best3178 has made the advancement [Withering Heights]
+[18:30:22] [Server thread/INFO]: teerazon has made the advancement [Withering Heights]
+[18:30:22] [Server thread/INFO]: NainobDebeste has made the advancement [Withering Heights]
+[18:30:33] [Server thread/INFO]: teerazon was blown up by Wither
+[18:30:33] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['teerazon's Head'/201243, uuid='e598bbaf-543e-4a13-8ef4-4d699d349f00', l='ServerLevel[world]', x=-140.47, y=65.14, z=-931.43, cpos=[-9, -59], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:31:40] [Server thread/INFO]: best3178 has reached the goal [Postmortal]
+[18:32:17] [Server thread/INFO]: NainobDebeste has reached the goal [Postmortal]
+[18:32:37] [Server thread/INFO]: Named entity Chicken['Little Ducky'/207607, uuid='4f03d0a5-4393-4095-a94a-b63546debb5a', l='ServerLevel[world]', x=-136.05, y=62.31, z=-848.71, cpos=[-9, -54], tl=9, v=true] died: Little Ducky was shot by best3178 using [ปล่อยในแบบเยอะๆ]
+[18:32:42] [Server thread/INFO]: best3178 was slain by teerazon
+[18:32:42] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/207729, uuid='2ef2dfe3-23f6-4aa6-a483-e81c013dbccc', l='ServerLevel[world]', x=-140.55, y=62.65, z=-837.42, cpos=[-9, -53], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:33:09] [Server thread/INFO]: NainobDebeste drowned while trying to escape teerazon
+[18:33:09] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['NainobDebeste's Head'/208309, uuid='3485a9ba-7e41-4737-8858-89226c290de1', l='ServerLevel[world]', x=-142.42, y=53.63, z=-819.99, cpos=[-9, -52], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:39:16] [Server thread/INFO]: NainobDebeste was slain by teerazon
+[18:39:16] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['NainobDebeste's Head'/216053, uuid='1f87f702-c85c-4f9b-913c-0c400c6006f5', l='ServerLevel[world]', x=-367.50, y=66.51, z=-955.38, cpos=[-23, -60], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:41:33] [Server thread/INFO]: NainobDebeste has made the advancement [Bring Home the Beacon]
+[18:41:33] [Server thread/INFO]: teerazon has made the advancement [Bring Home the Beacon]
+[18:52:31] [Server thread/WARN]: teerazon moved wrongly!
+[18:52:52] [Server thread/INFO]: teerazon fell from a high place
+[18:52:52] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['teerazon's Head'/241736, uuid='31ec9479-92de-4da3-bdcd-6eb261a609f0', l='ServerLevel[world]', x=-365.36, y=65.62, z=-965.73, cpos=[-23, -61], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-1987329526,-477349005,-1879783980,1968588225],name:"teerazon",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[18:57:34] [Server thread/WARN]: Happy Ghast (vehicle of teerazon) moved wrongly! 0.6555646900985428
+[19:03:55] [Server thread/WARN]: NainobDebeste moved wrongly!
+[19:08:50] [Server thread/WARN]: teerazon moved wrongly!
+[19:09:42] [Server thread/INFO]: best3178 was slain by Enderman
+[19:09:42] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['best3178's Head'/267843, uuid='a0b00bca-f1d0-4909-b175-bba2086c5a8e', l='ServerLevel[world_nether]', x=-798.78, y=58.62, z=-1329.32, cpos=[-50, -84], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;571166094,-1567804179,-1330752938,-1111878073],name:"best3178",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[19:15:55] [Server thread/INFO]: NainobDebeste was slain by teerazon
+[19:15:55] [Server thread/WARN]: [net.minecraft.server.commands.data.EntityDataAccessor] Serialization errors:
+ItemEntity['NainobDebeste's Head'/277942, uuid='f4a67f99-2b79-4e30-a026-bf960fd2f410', l='ServerLevel[world]', x=-379.46, y=64.56, z=-936.98, cpos=[-24, -59], tl=0, v=true]: Failed to decode value '{components:{"minecraft:custom_data":{vanilla_refresh_death_head:1b},"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}},count:1,id:"minecraft:player_head"}' from field 'Item': No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}]; No key value in MapLike[{name:"textures",signature:"vanilla_refresh_death_head"}] missed input: {"minecraft:profile":{id:[I;-769031403,-1031193669,-1849488080,-1343197450],name:"NainobDebeste",properties:[{name:"textures",signature:"vanilla_refresh_death_head"}]}}
+[19:16:41] [Server thread/INFO]: NainobDebeste lost connection: Disconnected
+[19:16:41] [Server thread/INFO]: NainobDebeste left the game
+[19:16:47] [Server thread/INFO]: Stopping the server
+[19:16:47] [Server thread/INFO]: Stopping server
+[19:16:47] [Server thread/INFO]: [Geyser-Spigot] Disabling Geyser-Spigot v2.9.0-SNAPSHOT
+[19:16:47] [Server thread/INFO]: [Geyser-Spigot] Shutting down Geyser.
+[19:16:47] [Server thread/INFO]: [Geyser-Spigot] Geyser shutdown successfully.
+[19:16:47] [Server thread/INFO]: [SimpleHarvest] Disabling SimpleHarvest v1.0.1
+[19:16:47] [Server thread/INFO]: [SimpleHarvest] SimpleHarvest disabled!
+[19:16:47] [Server thread/INFO]: [ViaVersion] Disabling ViaVersion v5.5.1
+[19:16:47] [Server thread/INFO]: [ViaVersion] ViaVersion has been disabled; uninjected the platform and shut down the scheduler.
+[19:16:47] [Server thread/INFO]: [floodgate] Disabling floodgate v2.2.5-SNAPSHOT (b121-55a85ec)
+[19:16:47] [Server thread/INFO]: Saving players
+[19:16:47] [Server thread/INFO]: teerazon lost connection: Server closed
+[19:16:47] [Server thread/INFO]: teerazon left the game
+[19:16:47] [Server thread/INFO]: best3178 lost connection: Server closed
+[19:16:47] [Server thread/INFO]: best3178 left the game
+[19:16:47] [WebSocketConnectReadThread-137/INFO]: [Geyser-Spigot] The skin uploader has been closed
+[19:16:47] [Server thread/INFO]: Saving worlds
+[19:16:47] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world'
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world'
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world'
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Saved 353 block chunks, 392 entity chunks, 0 poi chunks in world 'world' in 0.20s
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world'
+[19:16:47] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world'
+[19:16:48] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_nether]'/minecraft:the_nether
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_nether'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_nether'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_nether'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_nether' in 0.03s
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_nether'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_nether'
+[19:16:48] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_the_end]'/minecraft:the_end
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_the_end'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_the_end'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_the_end'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_the_end' in 0.03s
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_the_end'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_the_end'
+[19:16:48] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world_kattersstructures_deep_blue]'/kattersstructures:deep_blue
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk system to halt for world 'world_kattersstructures_deep_blue'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted chunk system for world 'world_kattersstructures_deep_blue'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saving all chunkholders for world 'world_kattersstructures_deep_blue'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Saved 0 block chunks, 0 entity chunks, 0 poi chunks in world 'world_kattersstructures_deep_blue' in 0.00s
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Waiting 60s for chunk I/O to halt for world 'world_kattersstructures_deep_blue'
+[19:16:48] [Server thread/INFO]: [ChunkHolderManager] Halted I/O scheduler for world 'world_kattersstructures_deep_blue'
+[19:16:48] [Server thread/INFO]: ThreadedAnvilChunkStorage (world): All chunks are saved
+[19:16:48] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[19:16:48] [Server thread/INFO]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[19:16:48] [Server thread/INFO]: ThreadedAnvilChunkStorage (deep_blue): All chunks are saved
+[19:16:48] [Server thread/INFO]: ThreadedAnvilChunkStorage: All dimensions are saved
+[19:16:48] [Server thread/INFO]: Waiting for all RegionFile I/O tasks to complete...
+[19:16:48] [Server thread/INFO]: All RegionFile I/O tasks to complete
+[19:16:48] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of worker pool for up to 60s...
+[19:16:48] [Server thread/INFO]: [MoonriseCommon] Awaiting termination of I/O pool for up to 60s...
